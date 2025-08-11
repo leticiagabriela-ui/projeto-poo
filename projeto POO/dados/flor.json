@@ -1,0 +1,22 @@
+[
+    {
+      "nome":"orquidea",
+      "tipo":"Phalaenopsis",
+      "preço": 15,
+      "quantidade":1
+    },
+    {
+      "nome": "Girassol",
+      "tipo":"Asteraceae",
+      "preço": 20,
+      "quantidade":  1
+    },
+  
+  {
+    "nome": "margarida",
+    "tipo": "Shasta",
+    "preço": 20  ,
+    "quantidade": 1  
+  }
+  
+  ]
